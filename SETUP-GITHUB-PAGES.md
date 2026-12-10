@@ -131,7 +131,6 @@ Edit files → `git add . && git commit -m "..." && git push` → the workflow r
   Visitors' browsers re-check `stats.json` every 10 minutes.
 - **Scheduled runs pause** after 60 days without any commit in the repo (GitHub rule) – a push or
   a manual "Run workflow" turns them back on.
-- **LinkedIn** has no public API for profile stats, so its numbers stay manual (`CONFIG.socials`).
 - **Custom domain (optional):** Settings → Pages → Custom domain, then add the DNS records GitHub shows.
 - **Local preview:** `python3 -m http.server 8000` in the folder → http://localhost:8000
   (no `stats.json` locally → manual stats are shown; that's expected).
