@@ -27,7 +27,7 @@ const CONFIG = {
     Location: "Austria, Vienna",
     Pronouns: "he/him",
     Hobbies: "coding, gaming, music",
-    Langs: "english, german",
+    Langs: "English, German",
   },
   socials: [
     { id: "discord", name: "Discord", icon: "fa-brands fa-discord", color: "#5865f2",
